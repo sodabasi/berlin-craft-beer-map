@@ -2,6 +2,8 @@
 
 **Where should I drink tonight?** A web map of 184 breweries, bars, beer gardens and beer shops in Berlin and Brandenburg. It suggests a place that is open this evening and that you can actually reach on foot, by bike or by train.
 
+**Open the map: [beermap.berlin](https://beermap.berlin)**
+
 ![A walking route through Friedrichshain, with opening days for the week and the stops on the map](docs/desktop.png)
 
 | Tonight                                     | A place                               | Routes                             |
