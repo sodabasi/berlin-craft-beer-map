@@ -24,6 +24,7 @@ site/                       the website, ready to serve as static files
   app.js, app.css           the whole app
   routes.js                 the ten routes
   data/places.json          venues, with opening hours in minutes after midnight
+  data/untappd.json         names of beers tried at some venues
   data/region.json          base map of Berlin and Brandenburg
   data/city.json            detailed base map of Berlin
 pipeline/
@@ -69,7 +70,7 @@ python pipeline/basemap.py
 
 - Venue details were checked in late December 2026 and will go out of date. Check with the venue before you go.
 - Places, addresses and map data come from [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) and the [Overture Maps Foundation](https://overturemaps.org), with details added from venue websites. OpenStreetMap data is available under the [Open Database License](https://opendatacommons.org/licenses/odbl/).
-- The venue research table is not part of this repository, and `data/untappd.json` is empty on purpose, because the original comes from personal check-ins.
+- The venue research table is not part of this repository. `data/untappd.json` lists beers tried at some of the venues, by name only.
 - The typeface is [Barlow](site/fonts/OFL.txt) (SIL Open Font License). MapLibre GL JS is included under its [BSD license](site/lib/maplibre-LICENSE.txt).
 
 ## License

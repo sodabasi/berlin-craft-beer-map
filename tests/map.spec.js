@@ -87,3 +87,19 @@ test('after midnight it still counts as the evening before', async ({ page }) =>
   await open(page, 'tonight');
   await expect(page.locator('.day')).toHaveText(/Friday/);
 });
+
+test('beer lists hold names only, and show up on the page', async ({ page }) => {
+  const beers = JSON.parse(readFileSync('site/data/untappd.json', 'utf8'));
+  for (const [id, list] of Object.entries(beers)) {
+    expect(
+      places.some((place) => place.id === id),
+      id,
+    ).toBe(true);
+    expect(['beers', 'buy'], id).toEqual(expect.arrayContaining(Object.keys(list)));
+    for (const beer of list.beers)
+      expect(['b', 'by']).toEqual(expect.arrayContaining(Object.keys(beer)));
+  }
+  await open(page, 'p007');
+  await expect(page.getByRole('heading', { name: 'Beers tried here' })).toBeVisible();
+  await expect(page.locator('.taps li')).toHaveCount(beers.p007.beers.length);
+});

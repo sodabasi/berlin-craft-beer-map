@@ -268,7 +268,7 @@
       ? `<div class="mine ${cls}"><p class="lab">Salih’s note</p><p class="y">${esc(t)}</p></div>`
       : '';
   // p.dog 1: OpenStreetMap says yes. 2: the general rule for bars, breweries and beer gardens. None: a shop or another exception.
-  // Optional beer names per venue, from data/untappd.json. The file in this repository is empty on purpose.
+  // Beer names per venue, from data/untappd.json. Names only: no count, style, rating or date.
   function taps(p) {
     const u = TAPS[p.id];
     if (!u) return '';
