@@ -1,6 +1,6 @@
 # Berlin Craft Beer Map 2027
 
-**Where should I drink tonight?** A web map of 184 breweries, bars, beer gardens and beer shops in Berlin and Brandenburg. It suggests a place that is open this evening and that you can actually reach on foot, by bike or by train.
+**Where should I drink tonight?** A web map of 181 breweries, bars, beer gardens and beer shops in Berlin and Brandenburg. It suggests a place that is open this evening and that you can actually reach on foot, by bike or by train.
 
 **Open the map: [beermap.berlin](https://beermap.berlin)**
 
