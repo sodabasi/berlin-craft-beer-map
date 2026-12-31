@@ -103,3 +103,18 @@ test('beer lists hold names only, and show up on the page', async ({ page }) => 
   await expect(page.getByRole('heading', { name: 'Beers tried here' })).toBeVisible();
   await expect(page.locator('.taps li')).toHaveCount(beers.p007.beers.length);
 });
+
+test('the Impressum and the privacy page are always within reach', async ({ page }) => {
+  const impressum = 'https://mein.online-impressum.de/beermap-berlin/#impressum';
+  for (const view of ['tonight', 'map', 'routes', 'passport', 'p007']) {
+    await open(page, view);
+    const link = page.locator('#brand a');
+    await expect(link, view).toBeInViewport();
+    await expect(link, view).toHaveAttribute('href', impressum);
+  }
+  await page.goto('/privacy.html');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Privacy');
+  await expect(page.locator('footer').getByRole('link', { name: 'Impressum' })).toBeVisible();
+  const { violations } = await new AxeBuilder({ page }).analyze();
+  expect(violations.map((v) => v.id)).toEqual([]);
+});

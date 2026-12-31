@@ -171,6 +171,17 @@ button {
   font-weight: 600;
   margin-right: auto;
 }
+#brand a {
+  color: #ddebe1;
+  font-size: 15px;
+  padding: 10px 0;
+}
+#brand a:hover {
+  color: #fff;
+}
+#brand a:focus-visible {
+  outline-color: #cde34f;
+}
 #tabs {
   grid-area: tabs;
   display: grid;

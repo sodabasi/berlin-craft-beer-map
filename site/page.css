@@ -1,0 +1,90 @@
+@font-face {
+  font-family: Barlow;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/barlow-latin-400-normal.woff2);
+}
+@font-face {
+  font-family: Barlow;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/barlow-latin-600-normal.woff2);
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/barlow-condensed-latin-700-normal.woff2);
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #fff;
+  color: #0c2a20;
+  font:
+    18px/1.55 Barlow,
+    Arial,
+    sans-serif;
+}
+header {
+  background: #123d2f;
+  padding: 16px 20px;
+}
+header a {
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+main,
+footer {
+  max-width: 680px;
+  margin: auto;
+  padding: 28px 20px;
+}
+h1,
+h2 {
+  font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  line-height: 1.05;
+  margin: 0;
+}
+h1 {
+  font-size: 44px;
+}
+h2 {
+  font-size: 28px;
+  margin-top: 32px;
+}
+p,
+address {
+  margin: 12px 0 0;
+  font-style: normal;
+  overflow-wrap: anywhere;
+}
+a {
+  color: #123d2f;
+}
+a:hover {
+  color: #c93a20;
+}
+:focus-visible {
+  outline: 3px solid #c93a20;
+  outline-offset: 2px;
+}
+header a:focus-visible {
+  outline-color: #cde34f;
+}
+mark {
+  background: #cde34f;
+  padding: 0 4px;
+}
+footer {
+  border-top: 2px solid #ddebe1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+}
+footer a {
+  padding: 8px 0;
+}

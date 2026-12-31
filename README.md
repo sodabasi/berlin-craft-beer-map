@@ -25,6 +25,7 @@ The site is plain HTML, CSS and JavaScript with [MapLibre GL](https://maplibre.o
 site/                       the website, ready to serve as static files
   app.js, app.css           the whole app
   routes.js                 the ten routes
+  privacy.html              how the site handles visitor data
   data/places.json          venues, with opening hours in minutes after midnight
   data/untappd.json         names of beers tried at some venues
   data/region.json          base map of Berlin and Brandenburg
