@@ -497,7 +497,7 @@
     return `<div class="sheet"><button class="back" data-do="close">${arrow}Back</button>
   <div class="head"><div><span class="tag ${p.s}">${status(p)}</span><h1>${esc(p.n)}</h1><p class="muted">${esc(p.a || p.k)}<br>${TYPE[p.t]}${p.s === 'open' && any ? ', ' + nowState(p).toLowerCase() : ''}</p></div>${coaster(p)}</div>
   ${p.s === 'unknown' ? `<p class="warn">We could not confirm that this place is open. ${esc(p.sn || '')} Call before you go.</p>` : p.s === 'closed' ? `<p class="warn">${esc(p.sn || 'It is reported as closed.')}</p>` : ''}
-  ${shut ? `<p class="warn">Closed up to and including ${fullDay(new Date(shut[1]))}.</p>` : winter(p, T) && p.s === 'open' ? `<p class="warn">${p.w === 2 ? 'It is closed for the winter. We do not know when it will reopen, so ask before you go.' : 'This is a beer garden. It may be closed in winter, so ask before you go.'}</p>` : ''}
+  ${shut ? `<p class="warn">Closed up to and including ${fullDay(new Date(shut[1]))}.</p>` : winter(p, T) && p.s === 'open' ? `<p class="warn">${p.w === 2 ? 'It is closed for the winter. Ask when it reopens before you go.' : 'This is a beer garden. It may be closed in winter, so ask before you go.'}</p>` : ''}
   ${p.y ? `<p class="y">${esc(p.y)}</p>` : ''}${mine(p.me)}
   ${p.s !== 'closed' ? `<div class="btns"><a class="btn red" href="https://www.google.com/maps/dir/?api=1&destination=${p.xy[1]},${p.xy[0]}">Get directions</a><button class="btn lite" data-stamp="${p.id}">${stamps[p.id] ? 'Remove stamp' : 'I’ve been here'}</button></div>` : ''}
   ${stamps[p.id] ? `<div class="mark">${stampSVG(p, stamps[p.id])}</div>` : ''}
