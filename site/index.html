@@ -31,6 +31,23 @@
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="stylesheet" href="lib/maplibre-gl.css" />
     <link rel="stylesheet" href="app.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Berlin Craft Beer Map 2027",
+        "alternateName": "beermap.berlin",
+        "url": "https://beermap.berlin/",
+        "inLanguage": "en"
+      }
+    </script>
+    <noscript
+      ><style>
+        .wait {
+          display: none;
+        }
+      </style></noscript
+    >
   </head>
   <body>
     <header id="brand">
@@ -51,7 +68,34 @@
       <a href="https://mein.online-impressum.de/beermap-berlin/#impressum">Impressum</a>
     </header>
     <nav id="tabs" aria-label="Sections"></nav>
-    <main id="panel"><p class="wait">Loading places…</p></main>
+    <main id="panel">
+      <noscript
+        ><div class="body">
+          <h1>Craft beer in Berlin and Brandenburg</h1>
+          <p>
+            This map lists 184 breweries, bars, beer gardens and beer shops in Berlin and
+            Brandenburg. It suggests a place that is open tonight and that you can reach on foot, by
+            bike or by train, and it shows opening hours, food, gardens and which places welcome
+            dogs.
+          </p>
+          <h2>Ten beer routes</h2>
+          <ul>
+            <li>Wedding courtyards</li>
+            <li>Alexanderplatz brauhauses</li>
+            <li>Around Görlitzer Park</li>
+            <li>Friedrichshain taps</li>
+            <li>Hasenheide to Neukölln</li>
+            <li>Kastanienallee to Pfefferberg</li>
+            <li>Gleisdreieck to Mitte</li>
+            <li>Potsdam, lake and park</li>
+            <li>Uckermark day trip</li>
+            <li>Siemensstadt and Spandau</li>
+          </ul>
+          <p>Please turn on JavaScript to use the map.</p>
+        </div></noscript
+      >
+      <p class="wait">Loading places…</p>
+    </main>
     <section id="mapbox" aria-label="Places on the map">
       <div id="map"></div>
       <div id="tools"></div>
