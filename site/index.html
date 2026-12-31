@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Berlin Craft Beer Map 2027</title>
+    <meta
+      name="description"
+      content="Where should I drink tonight? A map of breweries, bars, beer gardens and beer shops in Berlin and Brandenburg, with opening hours, ten routes and a stamp passport."
+    />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="lib/maplibre-gl.css" />
+    <link rel="stylesheet" href="app.css" />
+  </head>
+  <body>
+    <header id="brand">
+      <svg aria-hidden="true" width="34" height="34" viewBox="0 0 100 100" fill="none">
+        <path
+          d="M21.7 16.3A44 44 0 0 1 78.3 16.3M83.7 21.7A44 44 0 0 1 83.7 78.3M78.3 83.7A44 44 0 0 1 21.7 83.7M16.3 78.3A44 44 0 0 1 16.3 21.7"
+          stroke="#CDE34F"
+          stroke-width="11"
+        />
+        <path
+          d="M36 32h24v37a4 4 0 0 1-4 4H40a4 4 0 0 1-4-4zM60 42h5a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5h-5"
+          stroke="#fff"
+          stroke-width="6"
+          stroke-linejoin="round"
+        />
+      </svg>
+      <b>Berlin Craft Beer Map 2027</b>
+    </header>
+    <nav id="tabs" aria-label="Sections"></nav>
+    <main id="panel"><p class="wait">Loading places…</p></main>
+    <section id="mapbox" aria-label="Places on the map">
+      <div id="map"></div>
+      <div id="tools"></div>
+      <p id="maphint" role="status" hidden></p>
+    </section>
+    <aside id="sheet" aria-label="Place" tabindex="-1" hidden></aside>
+    <script src="lib/maplibre-gl.js"></script>
+    <script src="routes.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

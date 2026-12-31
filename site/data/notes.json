@@ -1,0 +1,27 @@
+{
+  "places": {
+    "p002": "I love the burger from the butcher inside Markthalle Neun. Heidenpeters is in the same hall, so you can have the burger and the beer in one stop.",
+    "p030": "A good place to catch your breath after a walk in Mauerpark.",
+    "p294": "A place to take it slow, by Görli. I had Sonnenallee, Sonnendeck and Nacht im Görli here.",
+    "p004": "I came by bike, with my dog in the trailer. James Biergarten in Panketal is a stop on the way.",
+    "p007": "The opening hours are short, so plan your Potsdam trip around them. I came with my dog and had The 900 Ale.",
+    "p003": "They have a big, wide fridge where you can see the whole colourful range at once. You can also order online and pick up here.",
+    "p033": "A great place with its own pizzas. I like the back garden, and I came with my dog.",
+    "p183": "I had a meal here and tried their beers. You can visit Kessel und Kelle on the same day.",
+    "p020": "I came with my dog, had the Flammkuchen and two of their beers."
+  },
+  "dog": [
+    "p007",
+    "p020",
+    "p033"
+  ],
+  "trips": [
+    {
+      "title": "Beer stops in Stralsund",
+      "sub": "By regional train. Stralsund is outside this map.",
+      "text": [
+        "Start at the Störtebeker Braugasthaus and the Störtebeker shop, then go to the Dolden Mädel in Stralsund. A pub by the harbour serves mulled wine in front of the stove."
+      ]
+    }
+  ]
+}

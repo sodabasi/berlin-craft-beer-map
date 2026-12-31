@@ -1,0 +1,19 @@
+{
+  "name": "berlin-craft-beer-map",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A static web map of craft beer places in Berlin and Brandenburg",
+  "type": "module",
+  "scripts": {
+    "start": "http-server site -p 8080 -c-1",
+    "test": "playwright test",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "http-server": "^14.1.1",
+    "prettier": "^3.10.3"
+  },
+  "license": "SEE LICENSE IN README.md"
+}

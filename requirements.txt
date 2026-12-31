@@ -1,0 +1,4 @@
+pyarrow>=20
+shapely>=2.1
+pytest>=8
+ruff>=0.12
