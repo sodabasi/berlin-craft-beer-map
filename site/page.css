@@ -88,3 +88,13 @@ footer {
 footer a {
   padding: 8px 0;
 }
+button {
+  font: inherit;
+  font-weight: 600;
+  color: #fff;
+  background: #123d2f;
+  border: 0;
+  border-radius: 6px;
+  padding: 10px 16px;
+  cursor: pointer;
+}

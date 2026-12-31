@@ -14,8 +14,8 @@
     <main>
       <h1>Privacy</h1>
       <p>
-        You can use this map without an account. It sets no cookies, shows no ads and does not
-        measure or track visitors.
+        You can use this map without an account. It sets no cookies and shows no ads. It counts
+        visits with GoatCounter, without building profiles of visitors.
       </p>
       <h2>Who is responsible</h2>
       <p>
@@ -47,19 +47,48 @@
         >
         has the details.
       </p>
+      <h2>Counting visits</h2>
+      <p>
+        To see how many people use the map, the site sends a short message to
+        <a href="https://www.goatcounter.com/">GoatCounter</a> each time you open it. GoatCounter is
+        run by Martin Tournoij in Ireland, on servers of Hetzner Online GmbH in Germany and Finland.
+      </p>
+      <p>
+        The message holds the address of the map without the place or route you are looking at, the
+        page title, the link you came from, any campaign text in the address and the width of your
+        screen. As with any request, your IP address and browser details are sent along. Your
+        stamps, your starting point and the places you open are not sent.
+      </p>
+      <p>
+        According to <a href="https://www.goatcounter.com/help/privacy">GoatCounter</a>, it works
+        out your country, language, browser and operating system and stores them only as totals. To
+        avoid counting you twice, it keeps your IP address and browser details in memory for up to 8
+        hours and does not write them to its database. It sets no cookies.
+      </p>
+      <p>
+        The legal basis is Article 6(1)(f) GDPR. The legitimate interest is knowing whether the map
+        is used. You can object here at any time:
+      </p>
+      <p>
+        <button id="count" type="button" hidden>Stop counting my visits</button>
+        <span id="count-state" role="status"></span>
+      </p>
+      <noscript><p>Without JavaScript, your visits are not counted.</p></noscript>
       <h2>What stays in your browser</h2>
       <p>
         The map saves two things in your browser’s local storage: your stamps with their dates, and
         your settings, meaning your starting point and how you are getting there. The functions you
         use need them (section 25(2) no. 2 TDDDG). They are not sent to anyone. The site never asks
-        for your device’s location. Clear the site data in your browser to delete everything.
+        for your device’s location. If you stop the counting above, that choice is saved there too.
+        Clear the site data in your browser to delete everything.
       </p>
       <h2>Links to other sites</h2>
       <p>
-        The map, its fonts and its data all load from this site. Links to the Impressum, venues,
-        Untappd, Instagram, Google Maps, VBB, OpenStreetMap and others only connect you to them when
-        you open them. “Get directions” passes the venue’s location to Google Maps. From then on,
-        that site’s own privacy rules apply.
+        The map, its fonts and its data all load from this site. Apart from the visit count, nothing
+        is sent to other services on its own. Links to the Impressum, venues, Untappd, Instagram,
+        Google Maps, VBB, OpenStreetMap and others only connect you to them when you open them. “Get
+        directions” passes the venue’s location to Google Maps. From then on, that site’s own
+        privacy rules apply.
       </p>
       <h2>If you get in touch</h2>
       <p>
@@ -82,5 +111,6 @@
       <a href="./">Back to the map</a>
       <a href="https://mein.online-impressum.de/beermap-berlin/#impressum">Impressum</a>
     </footer>
+    <script src="privacy.js"></script>
   </body>
 </html>

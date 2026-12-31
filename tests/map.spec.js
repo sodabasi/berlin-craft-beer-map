@@ -118,3 +118,25 @@ test('the Impressum and the privacy page are always within reach', async ({ page
   const { violations } = await new AxeBuilder({ page }).analyze();
   expect(violations.map((v) => v.id)).toEqual([]);
 });
+
+test('the visit count never holds the open place, and can be turned off', async ({ page }) => {
+  await open(page, 'p007');
+  const sent = await page.evaluate(() => window.goatcounter.get_data());
+  expect(sent.p).toBe('/');
+  expect(JSON.stringify(sent)).not.toContain('p007');
+
+  await page.goto('/privacy.html');
+  await page.getByRole('button', { name: 'Stop counting my visits' }).click();
+  await expect(page.getByRole('status')).toHaveText(
+    'Your visits from this browser are not counted.',
+  );
+  await open(page, 'tonight');
+  await page.evaluate(() => (window.goatcounter.allow_local = true));
+  expect(await page.evaluate(() => window.goatcounter.filter())).toContain('disabled');
+
+  await page.goto('/privacy.html');
+  await page.getByRole('button', { name: 'Count my visits again' }).click();
+  await open(page, 'tonight');
+  await page.evaluate(() => (window.goatcounter.allow_local = true));
+  expect(await page.evaluate(() => window.goatcounter.filter())).toBe(false);
+});

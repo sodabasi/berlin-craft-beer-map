@@ -19,7 +19,7 @@
 
 ## How it is built
 
-The site is plain HTML, CSS and JavaScript with [MapLibre GL](https://maplibre.org/). There is no framework, build step, account, cookie or tracker, and nothing loads from another server.
+The site is plain HTML, CSS and JavaScript with [MapLibre GL](https://maplibre.org/). There is no framework, build step, account or cookie, and nothing loads from another server. Visits are counted with [GoatCounter](https://www.goatcounter.com/), and visitors can turn that off on the [privacy page](https://beermap.berlin/privacy.html).
 
 ```
 site/                       the website, ready to serve as static files
@@ -74,14 +74,14 @@ python pipeline/basemap.py
 - Venue details were checked in late December 2026 and will go out of date. Check with the venue before you go.
 - Places, addresses and map data come from [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) and the [Overture Maps Foundation](https://overturemaps.org), with details added from venue websites. OpenStreetMap data is available under the [Open Database License](https://opendatacommons.org/licenses/odbl/).
 - The venue research table is not part of this repository. `data/untappd.json` lists beers tried at some of the venues, by name only.
-- The typeface is [Barlow](site/fonts/OFL.txt) (SIL Open Font License). MapLibre GL JS is included under its [BSD license](site/lib/maplibre-LICENSE.txt).
+- The typeface is [Barlow](site/fonts/OFL.txt) (SIL Open Font License). MapLibre GL JS is included under its [BSD license](site/lib/maplibre-LICENSE.txt), and GoatCounter’s `count.js` under its [ISC license](site/lib/count-LICENSE.txt).
 
 ## License
 
 The code is available under the [MIT license](LICENSE). It does not cover:
 
 - the personal notes in `site/data/notes.json` and the screenshots, which are not licensed for reuse
-- the map and venue data, the Barlow typeface and MapLibre GL JS, which keep the terms listed under [Data](#data)
+- the map and venue data, the Barlow typeface, MapLibre GL JS and `count.js`, which keep the terms listed under [Data](#data)
 
 ## Credits
 
